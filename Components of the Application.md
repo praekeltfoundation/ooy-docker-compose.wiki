@@ -1,4 +1,4 @@
-# ooy-docker-compose
+# What is ooy-docker-compose
 
 Docker-compose file  (named compose-combined.yaml) for the deployments of RapidPro (and additional components), Casepro, Content Repository and Big Query sync script for One 2 One Youth (LVCT). The docker-compose file also runs an Nginx container to direct traffic to the various applications.
 
