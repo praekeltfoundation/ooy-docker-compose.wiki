@@ -14,7 +14,7 @@
   - [Logs](Managing-the-Application#logs)
   - [Stop Containers](Managing-the-Application#stop-containers)
 - [Known issues](known-issues)
-  - [Casepro stops syncing messages](known-issues#Casepro-stops syncing-messages)
+  - [Casepro stops syncing messages](known-issues#Casepro-stops-syncing-messages)
   - [Server disk full](known-issues#Server-disk-full)
   - [RapidPro stops sending messages](known-issues#RapidPro-stops-sending-messages)
   - [Applications do not start up on docker restart](known-issues#Applications-do-not-start-up-on-docker-restart)
