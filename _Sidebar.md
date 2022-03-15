@@ -1,2 +1,2 @@
-- [[RapidPro-and-Contentrepo]]
-   - [[RapidPro-and-Contentrepo#variables-saved-for-each-page]]
+- [RapidPro and ContentRepo][[RapidPro-and-Contentrepo]]
+   - [variables saved for each page][[RapidPro-and-Contentrepo#variables-saved-for-each-page]]
