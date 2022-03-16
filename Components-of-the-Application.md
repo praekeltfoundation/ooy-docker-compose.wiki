@@ -56,7 +56,7 @@ The Content Repository is a Wagtail project developed by Praekelt.org to improve
 
 ## Big Query sync script
 
-The Big Query sync script is a small Python application that pulls data from the RapidPro API and pushes it to Google Big Query for analysis and reporting
+The Big Query sync script is a small Python application that pulls data from the RapidPro API and the Content Repository and pushes it to Google Big Query for analysis and reporting
 
 ### External services required for Big Query sync script
 
